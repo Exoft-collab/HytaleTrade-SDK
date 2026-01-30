@@ -1,0 +1,15 @@
+# Project specific ignores
+HytaleTradeAPI/target/
+HytaleTradeAPI/build_temp/
+ExampleEconomyBridge/target/
+ExampleEconomyBridge/build_temp/
+
+# General ignores
+*.jar
+.idea/
+*.iml
+.DS_Store
+.settings/
+.project
+.classpath
+.factorypath

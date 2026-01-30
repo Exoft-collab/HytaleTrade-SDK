@@ -1,0 +1,6 @@
+{
+    "main": "com.example.economybridge.ExampleEconomyBridgePlugin",
+    "name": "ExampleEconomyBridge",
+    "version": "1.0.0",
+    "dependencies": []
+}
